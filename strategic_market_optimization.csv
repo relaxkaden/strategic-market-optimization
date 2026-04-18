@@ -1,0 +1,401 @@
+firm_id,firm_name,segment,region,performance_tier,quarter,revenue_millions,profit_margin_pct,market_share_pct,rd_spend_millions,employee_count,customer_acquisition_cost,churn_rate_pct,nps_score,ad_spend_millions,yoy_revenue_growth_pct
+F001,Apex Systems,Cloud Infrastructure,East,High,Q1_2022,93.9,21.93,8.3,19.89,1512,153,1.28,65,9.68,
+F001,Apex Systems,Cloud Infrastructure,East,High,Q2_2022,103.28,25.4,8.12,21.23,860,446,3.84,71,13.41,
+F001,Apex Systems,Cloud Infrastructure,East,High,Q3_2022,112.0,20.95,8.71,21.23,1213,406,2.05,75,14.98,
+F001,Apex Systems,Cloud Infrastructure,East,High,Q4_2022,117.25,24.8,8.77,21.4,1648,190,6.23,75,17.18,
+F001,Apex Systems,Cloud Infrastructure,East,High,Q1_2023,128.85,23.58,8.52,27.32,2297,519,6.15,76,13.92,37.22
+F001,Apex Systems,Cloud Infrastructure,East,High,Q2_2023,141.8,24.5,8.66,32.39,1610,239,6.5,59,17.64,37.29
+F001,Apex Systems,Cloud Infrastructure,East,High,Q3_2023,151.66,25.61,8.86,31.57,1822,364,6.82,67,17.73,35.41
+F001,Apex Systems,Cloud Infrastructure,East,High,Q4_2023,161.33,23.69,8.88,32.26,2397,223,6.77,54,23.88,37.59
+F002,Corelink Technologies,EdTech,East,Mid,Q1_2022,32.87,17.0,2.03,4.36,257,458,4.96,37,1.66,
+F002,Corelink Technologies,EdTech,East,Mid,Q2_2022,34.26,16.66,2.36,3.58,440,343,6.39,57,4.59,
+F002,Corelink Technologies,EdTech,East,Mid,Q3_2022,35.4,19.62,1.89,4.67,419,696,2.76,41,2.24,
+F002,Corelink Technologies,EdTech,East,Mid,Q4_2022,37.02,18.87,2.22,4.35,589,131,4.61,58,3.49,
+F002,Corelink Technologies,EdTech,East,Mid,Q1_2023,38.3,19.02,2.41,4.81,618,527,2.24,34,2.28,16.51
+F002,Corelink Technologies,EdTech,East,Mid,Q2_2023,39.66,20.68,2.5,4.54,517,655,8.65,52,4.7,15.75
+F002,Corelink Technologies,EdTech,East,Mid,Q3_2023,41.56,20.15,2.65,5.25,644,191,6.69,49,3.22,17.39
+F002,Corelink Technologies,EdTech,East,Mid,Q4_2023,43.56,19.41,2.19,4.5,733,286,6.31,43,5.2,17.67
+F003,Driftwave,Cybersecurity,West,High,Q1_2022,70.13,28.13,5.69,16.26,1201,216,2.9,56,3.88,
+F003,Driftwave,Cybersecurity,West,High,Q2_2022,76.02,28.68,6.02,17.61,1005,127,3.98,75,9.74,
+F003,Driftwave,Cybersecurity,West,High,Q3_2022,84.8,29.0,6.11,20.55,1116,217,1.71,65,11.56,
+F003,Driftwave,Cybersecurity,West,High,Q4_2022,90.44,28.21,6.23,22.33,1432,285,2.77,62,8.45,
+F003,Driftwave,Cybersecurity,West,High,Q1_2023,97.65,26.75,6.5,23.2,1768,405,3.8,62,9.14,39.24
+F003,Driftwave,Cybersecurity,West,High,Q2_2023,105.04,26.45,6.34,19.94,1997,424,1.14,54,15.71,38.17
+F003,Driftwave,Cybersecurity,West,High,Q3_2023,112.91,31.88,6.34,28.26,992,263,1.6,59,8.65,33.14
+F003,Driftwave,Cybersecurity,West,High,Q4_2023,121.94,27.9,6.16,26.45,990,323,2.55,67,17.31,34.83
+F004,Ellipsis AI,EdTech,East,Mid,Q1_2022,56.5,19.99,2.94,7.29,1166,468,4.78,37,4.38,
+F004,Ellipsis AI,EdTech,East,Mid,Q2_2022,57.9,20.62,2.85,7.48,321,574,3.5,58,7.44,
+F004,Ellipsis AI,EdTech,East,Mid,Q3_2022,61.01,21.21,2.98,8.38,973,444,7.36,53,4.87,
+F004,Ellipsis AI,EdTech,East,Mid,Q4_2022,63.14,23.58,3.01,8.25,876,158,0.82,46,6.82,
+F004,Ellipsis AI,EdTech,East,Mid,Q1_2023,65.9,17.93,3.46,7.67,1023,184,9.38,48,4.77,16.63
+F004,Ellipsis AI,EdTech,East,Mid,Q2_2023,68.65,20.57,3.23,7.86,659,379,8.52,38,4.07,18.56
+F004,Ellipsis AI,EdTech,East,Mid,Q3_2023,73.17,21.33,2.81,8.46,589,609,9.1,48,9.22,19.94
+F004,Ellipsis AI,EdTech,East,Mid,Q4_2023,75.9,24.59,3.14,7.91,761,567,6.91,29,9.39,20.21
+F005,Foundry Cloud,EdTech,International,High,Q1_2022,145.48,26.51,8.97,16.82,1852,470,4.34,55,14.37,
+F005,Foundry Cloud,EdTech,International,High,Q2_2022,152.38,25.53,8.75,15.57,3091,472,4.55,80,10.74,
+F005,Foundry Cloud,EdTech,International,High,Q3_2022,163.95,23.41,9.13,21.25,1496,319,4.88,69,17.2,
+F005,Foundry Cloud,EdTech,International,High,Q4_2022,170.04,25.88,8.61,17.88,1763,444,1.8,63,24.37,
+F005,Foundry Cloud,EdTech,International,High,Q1_2023,183.02,24.95,8.97,23.61,3245,460,4.55,76,21.65,25.81
+F005,Foundry Cloud,EdTech,International,High,Q2_2023,190.48,28.2,8.82,25.6,2834,404,3.48,39,13.89,25.0
+F005,Foundry Cloud,EdTech,International,High,Q3_2023,196.57,27.99,9.19,24.96,1921,553,4.49,79,25.13,19.9
+F005,Foundry Cloud,EdTech,International,High,Q4_2023,212.59,25.61,8.9,27.15,2940,347,4.42,57,22.11,25.02
+F006,Greystone Analytics,FinTech,East,High,Q1_2022,137.81,31.15,5.97,17.2,1279,225,2.33,78,12.05,
+F006,Greystone Analytics,FinTech,East,High,Q2_2022,151.54,31.41,5.76,19.22,2673,159,5.43,51,19.52,
+F006,Greystone Analytics,FinTech,East,High,Q3_2022,163.04,33.02,6.12,25.72,2203,318,1.49,75,10.85,
+F006,Greystone Analytics,FinTech,East,High,Q4_2022,173.9,31.88,6.13,22.3,1857,303,4.47,60,13.91,
+F006,Greystone Analytics,FinTech,East,High,Q1_2023,187.21,30.84,6.27,25.03,2533,414,4.4,58,19.37,35.85
+F006,Greystone Analytics,FinTech,East,High,Q2_2023,209.09,32.71,5.33,31.6,1902,436,2.65,74,30.92,37.97
+F006,Greystone Analytics,FinTech,East,High,Q3_2023,231.65,30.59,5.93,32.48,3476,274,4.49,74,33.88,42.08
+F006,Greystone Analytics,FinTech,East,High,Q4_2023,253.86,31.62,5.95,31.14,3994,156,7.11,77,28.55,45.98
+F007,Helios Data,Cybersecurity,South,Mid,Q1_2022,55.96,10.89,4.91,11.14,789,424,5.11,35,3.54,
+F007,Helios Data,Cybersecurity,South,Mid,Q2_2022,60.49,13.1,5.07,14.04,1148,394,1.73,40,3.67,
+F007,Helios Data,Cybersecurity,South,Mid,Q3_2022,63.33,11.98,5.15,12.89,941,423,4.73,44,9.24,
+F007,Helios Data,Cybersecurity,South,Mid,Q4_2022,65.76,12.92,5.24,16.27,1122,335,9.19,36,6.84,
+F007,Helios Data,Cybersecurity,South,Mid,Q1_2023,69.54,13.13,5.11,15.18,791,355,5.87,51,10.17,24.26
+F007,Helios Data,Cybersecurity,South,Mid,Q2_2023,72.62,14.85,5.26,16.08,720,541,7.23,41,8.5,20.05
+F007,Helios Data,Cybersecurity,South,Mid,Q3_2023,76.6,13.35,4.7,14.93,1270,207,7.4,53,7.83,20.95
+F007,Helios Data,Cybersecurity,South,Mid,Q4_2023,79.91,16.47,5.38,16.87,1227,407,5.63,45,8.3,21.52
+F008,Ironclad Security,Cybersecurity,South,Low,Q1_2022,16.05,0.17,0.46,3.42,174,401,1.62,35,1.95,
+F008,Ironclad Security,Cybersecurity,South,Low,Q2_2022,16.05,-1.08,0.92,3.97,124,178,11.22,38,2.38,
+F008,Ironclad Security,Cybersecurity,South,Low,Q3_2022,16.22,3.0,0.79,3.46,295,273,1.64,46,1.83,
+F008,Ironclad Security,Cybersecurity,South,Low,Q4_2022,16.46,2.05,0.52,3.73,240,403,11.92,40,2.05,
+F008,Ironclad Security,Cybersecurity,South,Low,Q1_2023,16.55,3.89,0.54,3.61,105,697,11.19,33,0.84,3.09
+F008,Ironclad Security,Cybersecurity,South,Low,Q2_2023,16.45,2.15,0.87,3.65,323,767,7.77,51,2.03,2.5
+F008,Ironclad Security,Cybersecurity,South,Low,Q3_2023,16.84,2.9,0.74,3.33,178,254,11.05,49,0.85,3.82
+F008,Ironclad Security,Cybersecurity,South,Low,Q4_2023,16.93,2.29,1.01,4.18,214,306,3.4,31,1.04,2.88
+F009,Juniper Metrics,Cybersecurity,South,Mid,Q1_2022,21.16,17.14,4.29,4.62,232,128,7.6,46,2.8,
+F009,Juniper Metrics,Cybersecurity,South,Mid,Q2_2022,21.77,20.09,4.08,4.43,168,611,2.1,61,1.74,
+F009,Juniper Metrics,Cybersecurity,South,Mid,Q3_2022,22.6,19.55,4.1,5.52,424,133,8.52,57,1.84,
+F009,Juniper Metrics,Cybersecurity,South,Mid,Q4_2022,23.84,20.73,4.04,5.63,268,448,4.55,40,1.41,
+F009,Juniper Metrics,Cybersecurity,South,Mid,Q1_2023,24.53,17.5,4.18,5.88,283,678,4.03,46,2.82,15.91
+F009,Juniper Metrics,Cybersecurity,South,Mid,Q2_2023,25.12,20.92,3.94,5.42,491,460,5.13,62,3.54,15.4
+F009,Juniper Metrics,Cybersecurity,South,Mid,Q3_2023,26.27,21.15,4.25,5.75,278,304,8.22,34,2.16,16.22
+F009,Juniper Metrics,Cybersecurity,South,Mid,Q4_2023,27.51,21.56,4.46,5.22,451,485,6.53,57,3.1,15.4
+F010,Keystone SaaS,EdTech,South,Mid,Q1_2022,47.52,15.38,3.51,5.41,627,527,2.09,41,4.72,
+F010,Keystone SaaS,EdTech,South,Mid,Q2_2022,48.1,13.81,2.91,5.29,650,190,9.84,49,5.94,
+F010,Keystone SaaS,EdTech,South,Mid,Q3_2022,50.14,16.74,3.29,6.18,566,376,8.68,44,4.84,
+F010,Keystone SaaS,EdTech,South,Mid,Q4_2022,51.09,13.94,3.25,6.64,740,356,5.15,45,3.05,
+F010,Keystone SaaS,EdTech,South,Mid,Q1_2023,54.48,12.5,3.52,5.74,906,314,1.13,41,4.02,14.64
+F010,Keystone SaaS,EdTech,South,Mid,Q2_2023,58.04,15.92,3.13,6.84,792,169,5.27,41,4.99,20.66
+F010,Keystone SaaS,EdTech,South,Mid,Q3_2023,61.7,13.16,3.32,8.03,908,365,6.28,29,4.2,23.06
+F010,Keystone SaaS,EdTech,South,Mid,Q4_2023,64.88,18.44,3.4,7.55,815,419,3.55,38,4.18,27.0
+F011,Lattice Finance,Cloud Infrastructure,International,Mid,Q1_2022,51.88,19.81,4.84,11.3,1000,474,5.04,30,7.09,
+F011,Lattice Finance,Cloud Infrastructure,International,Mid,Q2_2022,55.16,19.47,4.85,9.74,916,605,3.7,47,6.34,
+F011,Lattice Finance,Cloud Infrastructure,International,Mid,Q3_2022,58.79,17.97,5.22,11.34,958,382,2.21,51,7.4,
+F011,Lattice Finance,Cloud Infrastructure,International,Mid,Q4_2022,60.76,25.17,5.02,13.8,1022,383,5.32,54,6.21,
+F011,Lattice Finance,Cloud Infrastructure,International,Mid,Q1_2023,63.51,22.65,5.07,12.24,677,365,6.17,50,6.56,22.41
+F011,Lattice Finance,Cloud Infrastructure,International,Mid,Q2_2023,66.83,19.82,5.11,14.24,802,601,7.63,50,4.58,21.16
+F011,Lattice Finance,Cloud Infrastructure,International,Mid,Q3_2023,69.98,22.55,5.2,12.37,448,547,8.07,48,9.84,19.03
+F011,Lattice Finance,Cloud Infrastructure,International,Mid,Q4_2023,72.29,22.14,5.44,13.4,874,504,7.72,47,4.72,18.97
+F012,Meridian Health Tech,Cybersecurity,Midwest,Mid,Q1_2022,55.9,9.44,4.05,12.09,792,532,4.63,53,6.4,
+F012,Meridian Health Tech,Cybersecurity,Midwest,Mid,Q2_2022,58.14,8.33,4.06,12.28,653,645,6.92,38,6.35,
+F012,Meridian Health Tech,Cybersecurity,Midwest,Mid,Q3_2022,58.77,12.17,3.5,11.19,727,311,4.06,56,3.94,
+F012,Meridian Health Tech,Cybersecurity,Midwest,Mid,Q4_2022,60.97,9.04,3.44,14.71,371,156,9.01,55,3.62,
+F012,Meridian Health Tech,Cybersecurity,Midwest,Mid,Q1_2023,63.37,10.64,3.89,13.97,678,130,3.87,38,6.4,13.37
+F012,Meridian Health Tech,Cybersecurity,Midwest,Mid,Q2_2023,64.41,11.15,4.02,16.05,1212,418,5.97,32,6.7,10.78
+F012,Meridian Health Tech,Cybersecurity,Midwest,Mid,Q3_2023,67.58,13.9,4.25,13.27,725,562,8.97,49,6.62,15.0
+F012,Meridian Health Tech,Cybersecurity,Midwest,Mid,Q4_2023,70.14,13.94,3.6,13.76,1291,681,7.73,48,7.06,15.03
+F013,Nexus Platforms,HealthTech,West,Mid,Q1_2022,23.76,8.99,1.3,3.47,342,493,5.26,35,2.83,
+F013,Nexus Platforms,HealthTech,West,Mid,Q2_2022,24.6,13.91,1.86,3.62,235,466,8.76,48,2.84,
+F013,Nexus Platforms,HealthTech,West,Mid,Q3_2022,25.81,8.67,1.36,3.99,501,239,7.32,44,2.89,
+F013,Nexus Platforms,HealthTech,West,Mid,Q4_2022,27.17,13.64,1.55,4.52,212,453,5.05,35,3.71,
+F013,Nexus Platforms,HealthTech,West,Mid,Q1_2023,28.66,10.68,1.77,5.08,424,669,8.08,38,2.16,20.61
+F013,Nexus Platforms,HealthTech,West,Mid,Q2_2023,29.84,13.72,1.81,4.77,301,608,4.97,37,1.61,21.3
+F013,Nexus Platforms,HealthTech,West,Mid,Q3_2023,31.5,14.97,1.72,4.34,448,333,9.35,55,2.87,22.05
+F013,Nexus Platforms,HealthTech,West,Mid,Q4_2023,33.44,15.32,1.81,4.66,439,596,7.34,32,4.88,23.09
+F014,Orbit EdTech,EdTech,South,Mid,Q1_2022,58.2,17.68,2.0,7.09,698,206,6.8,41,8.03,
+F014,Orbit EdTech,EdTech,South,Mid,Q2_2022,61.46,19.8,1.75,7.68,590,140,3.47,53,7.55,
+F014,Orbit EdTech,EdTech,South,Mid,Q3_2022,64.15,18.62,1.87,7.33,829,560,2.81,39,8.83,
+F014,Orbit EdTech,EdTech,South,Mid,Q4_2022,65.83,18.15,2.09,8.04,1194,273,3.0,46,8.18,
+F014,Orbit EdTech,EdTech,South,Mid,Q1_2023,68.82,22.02,1.97,8.35,1057,602,1.45,57,8.65,18.25
+F014,Orbit EdTech,EdTech,South,Mid,Q2_2023,72.66,20.38,2.44,8.73,768,516,3.22,30,4.93,18.23
+F014,Orbit EdTech,EdTech,South,Mid,Q3_2023,75.04,19.07,2.42,9.03,1238,184,1.15,55,3.92,16.98
+F014,Orbit EdTech,EdTech,South,Mid,Q4_2023,79.73,22.78,1.97,8.56,1330,388,4.52,38,6.95,21.11
+F015,Pinnacle Cyber,FinTech,East,Mid,Q1_2022,53.96,11.89,5.11,7.75,967,627,4.63,32,7.76,
+F015,Pinnacle Cyber,FinTech,East,Mid,Q2_2022,55.03,15.62,5.28,6.66,1042,110,1.45,43,7.83,
+F015,Pinnacle Cyber,FinTech,East,Mid,Q3_2022,56.53,14.53,5.21,9.04,669,335,2.87,56,6.0,
+F015,Pinnacle Cyber,FinTech,East,Mid,Q4_2022,57.92,12.88,4.84,8.77,562,392,2.15,60,7.46,
+F015,Pinnacle Cyber,FinTech,East,Mid,Q1_2023,59.69,18.69,4.92,7.95,729,625,6.86,53,7.71,10.61
+F015,Pinnacle Cyber,FinTech,East,Mid,Q2_2023,59.55,18.71,5.31,7.65,1026,479,3.83,40,7.66,8.21
+F015,Pinnacle Cyber,FinTech,East,Mid,Q3_2023,61.18,14.53,4.72,9.52,887,551,2.14,41,7.65,8.23
+F015,Pinnacle Cyber,FinTech,East,Mid,Q4_2023,63.73,18.8,5.58,7.84,734,518,3.22,32,6.0,10.02
+F016,Quantum Ledger,Cloud Infrastructure,South,High,Q1_2022,71.95,21.65,7.27,16.1,786,313,3.24,65,9.34,
+F016,Quantum Ledger,Cloud Infrastructure,South,High,Q2_2022,77.96,22.14,7.52,14.75,1495,428,2.5,68,4.62,
+F016,Quantum Ledger,Cloud Infrastructure,South,High,Q3_2022,82.75,20.04,7.77,14.62,1404,563,3.24,57,8.49,
+F016,Quantum Ledger,Cloud Infrastructure,South,High,Q4_2022,88.63,21.54,7.66,15.53,1516,431,1.53,74,10.97,
+F016,Quantum Ledger,Cloud Infrastructure,South,High,Q1_2023,95.35,23.1,7.66,18.01,782,423,6.64,50,13.03,32.52
+F016,Quantum Ledger,Cloud Infrastructure,South,High,Q2_2023,101.11,21.94,7.56,17.6,1807,499,2.51,75,5.06,29.7
+F016,Quantum Ledger,Cloud Infrastructure,South,High,Q3_2023,107.55,21.42,7.59,20.75,997,278,1.72,62,15.84,29.97
+F016,Quantum Ledger,Cloud Infrastructure,South,High,Q4_2023,113.88,24.24,8.07,25.1,2302,445,3.87,65,7.06,28.49
+F017,Ridgeline Cloud,HealthTech,East,High,Q1_2022,70.72,31.61,11.13,12.46,920,314,4.17,62,6.99,
+F017,Ridgeline Cloud,HealthTech,East,High,Q2_2022,77.58,30.99,11.4,10.67,1373,243,2.65,64,9.13,
+F017,Ridgeline Cloud,HealthTech,East,High,Q3_2022,85.51,30.26,10.93,13.57,1647,239,0.81,55,6.32,
+F017,Ridgeline Cloud,HealthTech,East,High,Q4_2022,94.99,27.56,10.85,15.07,1343,266,5.2,51,12.66,
+F017,Ridgeline Cloud,HealthTech,East,High,Q1_2023,104.53,32.78,10.72,15.31,1261,130,2.4,75,11.23,47.8
+F017,Ridgeline Cloud,HealthTech,East,High,Q2_2023,115.92,31.82,11.12,20.94,1231,483,5.55,51,14.12,49.42
+F017,Ridgeline Cloud,HealthTech,East,High,Q3_2023,129.82,33.02,11.45,22.64,2010,162,7.67,65,11.85,51.82
+F017,Ridgeline Cloud,HealthTech,East,High,Q4_2023,142.22,34.51,11.6,25.4,2102,139,2.1,63,14.65,49.72
+F018,Sequoia AI,HealthTech,East,Mid,Q1_2022,63.05,12.29,2.11,10.22,1148,426,4.32,47,8.76,
+F018,Sequoia AI,HealthTech,East,Mid,Q2_2022,65.88,12.98,2.22,10.62,953,97,7.52,50,5.79,
+F018,Sequoia AI,HealthTech,East,Mid,Q3_2022,69.03,15.38,2.56,11.31,1021,129,2.08,39,6.18,
+F018,Sequoia AI,HealthTech,East,Mid,Q4_2022,72.64,12.44,2.26,11.58,673,351,5.24,48,4.27,
+F018,Sequoia AI,HealthTech,East,Mid,Q1_2023,74.47,14.49,2.9,10.73,726,619,6.92,49,5.47,18.11
+F018,Sequoia AI,HealthTech,East,Mid,Q2_2023,77.64,14.55,2.66,11.17,1138,571,6.85,48,7.46,17.85
+F018,Sequoia AI,HealthTech,East,Mid,Q3_2023,80.04,15.27,2.53,14.37,805,394,5.62,37,4.46,15.95
+F018,Sequoia AI,HealthTech,East,Mid,Q4_2023,85.3,14.35,2.86,11.74,1675,176,6.58,46,8.72,17.43
+F019,Tidewater SaaS,FinTech,South,Low,Q1_2022,15.18,6.62,1.13,1.96,226,316,9.08,54,1.74,
+F019,Tidewater SaaS,FinTech,South,Low,Q2_2022,15.69,6.14,1.62,2.35,218,540,2.46,44,1.88,
+F019,Tidewater SaaS,FinTech,South,Low,Q3_2022,16.06,5.92,1.24,2.38,181,391,7.95,39,0.98,
+F019,Tidewater SaaS,FinTech,South,Low,Q4_2022,16.68,6.82,1.57,2.32,211,301,9.77,20,1.28,
+F019,Tidewater SaaS,FinTech,South,Low,Q1_2023,17.14,7.32,1.5,2.2,204,310,3.23,37,2.27,12.93
+F019,Tidewater SaaS,FinTech,South,Low,Q2_2023,17.88,11.21,1.64,2.52,204,286,7.07,31,2.47,13.97
+F019,Tidewater SaaS,FinTech,South,Low,Q3_2023,18.51,9.65,1.36,2.28,113,673,11.7,24,2.67,15.25
+F019,Tidewater SaaS,FinTech,South,Low,Q4_2023,18.89,8.47,1.54,2.7,390,766,6.24,36,1.16,13.22
+F020,Unified Metrics,Cloud Infrastructure,International,Mid,Q1_2022,46.02,17.89,1.47,10.21,629,204,1.54,57,4.21,
+F020,Unified Metrics,Cloud Infrastructure,International,Mid,Q2_2022,47.27,17.56,2.27,10.5,849,555,1.84,37,5.85,
+F020,Unified Metrics,Cloud Infrastructure,International,Mid,Q3_2022,49.25,22.05,1.85,8.5,795,585,2.78,53,6.59,
+F020,Unified Metrics,Cloud Infrastructure,International,Mid,Q4_2022,51.43,19.67,2.06,8.84,898,248,7.99,43,3.95,
+F020,Unified Metrics,Cloud Infrastructure,International,Mid,Q1_2023,53.51,19.2,2.12,9.34,728,307,3.35,39,6.11,16.27
+F020,Unified Metrics,Cloud Infrastructure,International,Mid,Q2_2023,56.61,22.66,2.47,11.88,843,441,7.39,44,3.69,19.76
+F020,Unified Metrics,Cloud Infrastructure,International,Mid,Q3_2023,59.53,21.16,2.16,11.81,550,495,3.22,54,6.32,20.87
+F020,Unified Metrics,Cloud Infrastructure,International,Mid,Q4_2023,63.53,19.6,2.29,13.57,923,641,6.19,61,5.32,23.53
+F021,Vantage FinTech,EdTech,East,Low,Q1_2022,17.11,1.24,1.15,2.32,313,487,6.73,46,2.01,
+F021,Vantage FinTech,EdTech,East,Low,Q2_2022,17.4,-1.8,1.26,2.19,160,465,10.75,32,2.47,
+F021,Vantage FinTech,EdTech,East,Low,Q3_2022,17.57,1.21,1.26,2.02,325,420,9.46,26,2.25,
+F021,Vantage FinTech,EdTech,East,Low,Q4_2022,17.47,2.82,1.38,2.31,348,604,1.74,35,2.29,
+F021,Vantage FinTech,EdTech,East,Low,Q1_2023,17.56,1.44,1.36,1.79,319,329,5.82,35,1.36,2.63
+F021,Vantage FinTech,EdTech,East,Low,Q2_2023,17.69,4.83,0.82,2.07,345,295,11.76,21,1.65,1.68
+F021,Vantage FinTech,EdTech,East,Low,Q3_2023,18.13,5.82,0.85,2.4,138,455,9.88,35,1.37,3.21
+F021,Vantage FinTech,EdTech,East,Low,Q4_2023,18.51,4.68,0.9,1.91,219,690,6.0,46,1.88,5.96
+F022,Wavefront Systems,SaaS,East,Mid,Q1_2022,22.92,14.84,4.25,4.3,252,566,8.19,38,1.92,
+F022,Wavefront Systems,SaaS,East,Mid,Q2_2022,23.61,16.44,3.91,4.3,166,484,1.44,32,2.66,
+F022,Wavefront Systems,SaaS,East,Mid,Q3_2022,23.66,15.24,4.12,3.79,372,528,9.64,44,1.42,
+F022,Wavefront Systems,SaaS,East,Mid,Q4_2022,24.37,15.57,4.17,3.89,433,130,2.72,33,1.51,
+F022,Wavefront Systems,SaaS,East,Mid,Q1_2023,25.51,18.0,4.48,4.33,244,419,1.22,55,2.85,11.28
+F022,Wavefront Systems,SaaS,East,Mid,Q2_2023,26.29,16.67,4.77,5.03,262,321,5.46,53,3.09,11.36
+F022,Wavefront Systems,SaaS,East,Mid,Q3_2023,26.64,18.41,4.21,4.18,380,602,2.91,39,1.84,12.6
+F022,Wavefront Systems,SaaS,East,Mid,Q4_2023,27.5,18.2,4.21,4.85,438,326,2.52,30,1.94,12.83
+F023,Xenon Health,Cloud Infrastructure,South,Low,Q1_2022,12.82,4.81,1.07,2.61,133,519,1.56,43,1.45,
+F023,Xenon Health,Cloud Infrastructure,South,Low,Q2_2022,13.09,8.32,1.1,2.34,192,571,6.37,31,1.58,
+F023,Xenon Health,Cloud Infrastructure,South,Low,Q3_2022,13.54,2.8,1.41,2.78,165,286,7.43,28,1.18,
+F023,Xenon Health,Cloud Infrastructure,South,Low,Q4_2022,14.06,6.32,0.93,2.72,305,272,9.83,28,1.64,
+F023,Xenon Health,Cloud Infrastructure,South,Low,Q1_2023,14.69,6.39,1.19,2.57,243,707,6.78,46,1.72,14.61
+F023,Xenon Health,Cloud Infrastructure,South,Low,Q2_2023,14.64,5.27,1.19,3.06,257,123,2.19,34,1.05,11.85
+F023,Xenon Health,Cloud Infrastructure,South,Low,Q3_2023,15.28,9.46,0.78,3.41,135,483,5.33,37,1.42,12.81
+F023,Xenon Health,Cloud Infrastructure,South,Low,Q4_2023,15.4,8.2,0.98,2.93,333,547,11.88,23,1.98,9.52
+F024,Yardstick Analytics,FinTech,East,Mid,Q1_2022,41.11,13.4,2.78,6.52,701,512,8.6,34,4.33,
+F024,Yardstick Analytics,FinTech,East,Mid,Q2_2022,42.74,15.22,2.34,5.22,764,587,7.11,49,3.13,
+F024,Yardstick Analytics,FinTech,East,Mid,Q3_2022,44.35,13.8,2.61,6.76,717,230,0.78,30,5.42,
+F024,Yardstick Analytics,FinTech,East,Mid,Q4_2022,44.88,14.2,2.09,6.15,762,592,2.66,48,5.53,
+F024,Yardstick Analytics,FinTech,East,Mid,Q1_2023,46.9,17.59,2.55,6.19,452,217,6.88,49,5.88,14.07
+F024,Yardstick Analytics,FinTech,East,Mid,Q2_2023,48.37,15.71,2.79,6.59,793,386,6.01,67,4.54,13.17
+F024,Yardstick Analytics,FinTech,East,Mid,Q3_2023,49.73,16.03,2.72,7.34,837,668,9.07,56,3.59,12.13
+F024,Yardstick Analytics,FinTech,East,Mid,Q4_2023,50.96,16.69,2.77,7.63,822,656,2.72,44,5.15,13.55
+F025,Zenith Cloud,HealthTech,East,Low,Q1_2022,17.86,-4.1,0.64,2.81,254,791,1.95,45,1.56,
+F025,Zenith Cloud,HealthTech,East,Low,Q2_2022,17.9,-5.18,0.55,2.74,398,681,5.04,23,0.98,
+F025,Zenith Cloud,HealthTech,East,Low,Q3_2022,17.29,-1.47,0.83,2.64,416,612,9.21,23,1.31,
+F025,Zenith Cloud,HealthTech,East,Low,Q4_2022,17.03,-5.79,1.01,2.95,390,336,5.45,42,1.17,
+F025,Zenith Cloud,HealthTech,East,Low,Q1_2023,17.14,-3.17,0.7,2.94,284,513,5.69,51,1.77,-4.05
+F025,Zenith Cloud,HealthTech,East,Low,Q2_2023,16.42,-1.32,0.78,2.41,228,348,8.68,34,2.44,-8.28
+F025,Zenith Cloud,HealthTech,East,Low,Q3_2023,16.43,-1.95,0.52,2.41,245,328,10.05,37,1.53,-5.0
+F025,Zenith Cloud,HealthTech,East,Low,Q4_2023,16.39,-2.6,0.38,2.81,183,637,11.26,21,1.34,-3.78
+F026,Aurora Networks,EdTech,South,High,Q1_2022,144.09,16.63,6.12,16.72,1196,414,2.36,69,12.67,
+F026,Aurora Networks,EdTech,South,High,Q2_2022,152.53,20.68,6.22,19.03,2064,406,3.81,77,20.33,
+F026,Aurora Networks,EdTech,South,High,Q3_2022,163.16,18.36,6.46,20.43,3220,165,6.18,53,23.64,
+F026,Aurora Networks,EdTech,South,High,Q4_2022,177.71,19.45,6.53,18.29,1687,349,6.85,72,19.27,
+F026,Aurora Networks,EdTech,South,High,Q1_2023,188.77,21.05,6.69,19.9,2840,425,2.82,67,27.87,31.01
+F026,Aurora Networks,EdTech,South,High,Q2_2023,206.53,18.27,7.0,27.01,3831,177,6.07,80,26.35,35.4
+F026,Aurora Networks,EdTech,South,High,Q3_2023,216.92,18.8,6.34,27.35,3994,273,3.65,50,31.29,32.95
+F026,Aurora Networks,EdTech,South,High,Q4_2023,228.86,20.22,6.63,27.71,4563,152,0.8,64,18.37,28.78
+F027,Beacon Finance,Cloud Infrastructure,South,Mid,Q1_2022,28.03,9.01,3.44,4.77,226,617,4.51,48,1.94,
+F027,Beacon Finance,Cloud Infrastructure,South,Mid,Q2_2022,28.1,10.43,3.28,6.45,457,513,9.11,45,3.25,
+F027,Beacon Finance,Cloud Infrastructure,South,Mid,Q3_2022,29.52,10.66,3.56,6.43,296,519,7.47,57,3.65,
+F027,Beacon Finance,Cloud Infrastructure,South,Mid,Q4_2022,30.8,11.73,3.76,5.98,609,269,2.2,57,3.05,
+F027,Beacon Finance,Cloud Infrastructure,South,Mid,Q1_2023,31.9,10.09,4.06,6.49,490,547,7.7,61,3.47,13.8
+F027,Beacon Finance,Cloud Infrastructure,South,Mid,Q2_2023,33.72,11.69,4.08,6.95,225,237,5.54,36,4.88,19.99
+F027,Beacon Finance,Cloud Infrastructure,South,Mid,Q3_2023,34.57,11.85,3.99,7.15,641,409,4.44,62,4.37,17.1
+F027,Beacon Finance,Cloud Infrastructure,South,Mid,Q4_2023,35.22,11.48,3.79,6.47,641,168,6.82,55,5.27,14.34
+F028,Cascade Security,SaaS,West,Mid,Q1_2022,52.16,9.3,3.41,9.55,983,579,4.19,49,4.08,
+F028,Cascade Security,SaaS,West,Mid,Q2_2022,54.07,8.06,3.54,9.24,629,435,6.38,45,5.95,
+F028,Cascade Security,SaaS,West,Mid,Q3_2022,54.38,11.01,3.65,9.66,909,391,6.91,39,7.34,
+F028,Cascade Security,SaaS,West,Mid,Q4_2022,55.81,11.66,3.73,11.37,725,228,6.73,39,7.89,
+F028,Cascade Security,SaaS,West,Mid,Q1_2023,56.86,12.75,3.65,9.05,1053,588,3.24,51,7.15,9.02
+F028,Cascade Security,SaaS,West,Mid,Q2_2023,59.87,10.2,3.58,9.51,802,453,8.24,49,3.69,10.73
+F028,Cascade Security,SaaS,West,Mid,Q3_2023,62.47,12.26,3.9,11.69,905,315,2.96,30,8.58,14.88
+F028,Cascade Security,SaaS,West,Mid,Q4_2023,65.06,15.21,3.89,11.4,998,138,1.47,48,4.73,16.58
+F029,Datavault Inc,SaaS,International,Mid,Q1_2022,53.6,18.61,2.37,8.83,1041,447,8.34,51,2.96,
+F029,Datavault Inc,SaaS,International,Mid,Q2_2022,56.86,16.0,2.43,11.26,706,233,3.12,56,4.41,
+F029,Datavault Inc,SaaS,International,Mid,Q3_2022,59.51,18.41,2.79,12.12,627,282,4.76,56,4.4,
+F029,Datavault Inc,SaaS,International,Mid,Q4_2022,63.25,20.7,2.47,9.83,970,516,9.04,44,8.85,
+F029,Datavault Inc,SaaS,International,Mid,Q1_2023,66.64,19.47,2.52,12.13,837,241,0.57,55,6.79,24.32
+F029,Datavault Inc,SaaS,International,Mid,Q2_2023,69.73,18.16,2.57,11.87,1324,552,0.5,39,5.48,22.64
+F029,Datavault Inc,SaaS,International,Mid,Q3_2023,73.25,18.37,2.31,14.74,1058,114,5.22,47,5.67,23.09
+F029,Datavault Inc,SaaS,International,Mid,Q4_2023,75.47,19.36,2.61,15.15,1137,530,3.56,53,9.97,19.33
+F030,Echo EdTech,Cybersecurity,International,Low,Q1_2022,13.46,3.91,1.18,2.91,183,580,10.59,19,0.78,
+F030,Echo EdTech,Cybersecurity,International,Low,Q2_2022,13.47,9.22,1.06,3.36,111,280,1.8,41,1.66,
+F030,Echo EdTech,Cybersecurity,International,Low,Q3_2022,13.45,7.35,0.98,3.02,179,235,10.04,16,0.8,
+F030,Echo EdTech,Cybersecurity,International,Low,Q4_2022,13.66,7.13,1.13,2.75,142,175,3.6,24,1.06,
+F030,Echo EdTech,Cybersecurity,International,Low,Q1_2023,14.11,7.29,1.28,3.32,220,548,3.83,27,1.74,4.81
+F030,Echo EdTech,Cybersecurity,International,Low,Q2_2023,14.5,7.9,0.87,2.83,161,386,9.28,21,0.9,7.64
+F030,Echo EdTech,Cybersecurity,International,Low,Q3_2023,14.78,8.57,1.29,2.9,233,196,6.93,21,1.48,9.88
+F030,Echo EdTech,Cybersecurity,International,Low,Q4_2023,14.89,11.93,1.11,3.28,148,479,9.6,20,1.38,9.03
+F031,Flux Technologies,Cybersecurity,East,Mid,Q1_2022,26.3,17.65,4.21,5.08,500,150,1.18,45,3.05,
+F031,Flux Technologies,Cybersecurity,East,Mid,Q2_2022,27.54,12.33,4.42,6.33,309,147,9.76,39,1.73,
+F031,Flux Technologies,Cybersecurity,East,Mid,Q3_2022,28.7,14.05,4.38,6.28,516,489,7.42,61,3.13,
+F031,Flux Technologies,Cybersecurity,East,Mid,Q4_2022,29.7,15.88,3.9,7.2,301,198,7.56,60,3.31,
+F031,Flux Technologies,Cybersecurity,East,Mid,Q1_2023,30.23,15.87,4.31,7.5,367,159,6.92,58,4.31,14.93
+F031,Flux Technologies,Cybersecurity,East,Mid,Q2_2023,31.35,15.28,3.75,6.52,519,302,8.11,38,4.12,13.85
+F031,Flux Technologies,Cybersecurity,East,Mid,Q3_2023,32.7,17.09,4.32,7.55,709,219,1.16,33,1.85,13.93
+F031,Flux Technologies,Cybersecurity,East,Mid,Q4_2023,33.95,15.87,4.64,7.06,459,539,5.68,60,3.96,14.29
+F032,Granite SaaS,FinTech,International,Mid,Q1_2022,44.09,18.42,2.63,6.22,426,302,6.3,55,2.5,
+F032,Granite SaaS,FinTech,International,Mid,Q2_2022,46.01,17.55,2.57,7.28,623,402,6.13,58,2.64,
+F032,Granite SaaS,FinTech,International,Mid,Q3_2022,48.41,19.09,2.73,6.84,804,655,6.97,46,6.25,
+F032,Granite SaaS,FinTech,International,Mid,Q4_2022,48.68,19.42,2.31,6.5,825,196,1.22,37,7.01,
+F032,Granite SaaS,FinTech,International,Mid,Q1_2023,50.38,20.15,3.0,6.96,717,413,2.05,37,5.17,14.26
+F032,Granite SaaS,FinTech,International,Mid,Q2_2023,51.67,17.61,2.63,7.61,511,253,1.17,36,3.9,12.29
+F032,Granite SaaS,FinTech,International,Mid,Q3_2023,53.79,16.37,2.93,6.74,626,642,4.4,40,5.22,11.11
+F032,Granite SaaS,FinTech,International,Mid,Q4_2023,55.99,17.31,2.79,7.4,968,300,2.26,65,4.62,15.02
+F033,Horizon AI,Cloud Infrastructure,East,Low,Q1_2022,12.91,-7.07,1.92,2.21,50,201,8.72,40,1.22,
+F033,Horizon AI,Cloud Infrastructure,East,Low,Q2_2022,13.11,-5.52,1.53,2.63,50,85,4.04,30,0.67,
+F033,Horizon AI,Cloud Infrastructure,East,Low,Q3_2022,13.15,-4.29,1.8,2.86,171,624,8.44,22,0.98,
+F033,Horizon AI,Cloud Infrastructure,East,Low,Q4_2022,13.14,-6.46,2.01,2.91,238,269,7.01,58,0.92,
+F033,Horizon AI,Cloud Infrastructure,East,Low,Q1_2023,13.15,-4.15,1.21,2.5,265,450,11.79,43,0.88,1.89
+F033,Horizon AI,Cloud Infrastructure,East,Low,Q2_2023,13.49,-3.13,1.68,2.88,164,199,2.66,26,1.56,2.89
+F033,Horizon AI,Cloud Infrastructure,East,Low,Q3_2023,13.54,-2.98,1.78,3.08,151,416,7.92,28,1.27,2.94
+F033,Horizon AI,Cloud Infrastructure,East,Low,Q4_2023,13.52,-0.56,2.04,2.98,166,618,7.33,39,0.7,2.89
+F034,Inflection Health,Cloud Infrastructure,West,High,Q1_2022,93.17,36.58,7.54,19.38,1610,505,2.65,53,11.47,
+F034,Inflection Health,Cloud Infrastructure,West,High,Q2_2022,99.83,35.68,8.05,22.59,1254,142,2.62,65,5.42,
+F034,Inflection Health,Cloud Infrastructure,West,High,Q3_2022,106.91,36.71,7.66,19.43,1589,90,6.34,46,8.76,
+F034,Inflection Health,Cloud Infrastructure,West,High,Q4_2022,117.07,36.43,7.78,21.61,1030,136,4.07,60,8.82,
+F034,Inflection Health,Cloud Infrastructure,West,High,Q1_2023,124.84,36.75,7.65,25.63,1471,396,3.37,51,8.5,33.99
+F034,Inflection Health,Cloud Infrastructure,West,High,Q2_2023,134.73,35.01,8.16,26.43,2003,484,2.48,71,14.54,34.96
+F034,Inflection Health,Cloud Infrastructure,West,High,Q3_2023,143.18,38.29,7.86,26.86,1641,296,5.32,70,7.43,33.92
+F034,Inflection Health,Cloud Infrastructure,West,High,Q4_2023,155.73,35.12,8.13,27.72,2419,145,0.71,52,21.98,33.02
+F035,Jetstream Cloud,HealthTech,South,Mid,Q1_2022,42.06,12.4,2.42,7.19,469,168,6.03,45,5.98,
+F035,Jetstream Cloud,HealthTech,South,Mid,Q2_2022,43.8,13.63,2.15,7.63,493,494,6.46,57,2.55,
+F035,Jetstream Cloud,HealthTech,South,Mid,Q3_2022,45.53,16.99,2.25,8.1,797,247,2.09,47,3.67,
+F035,Jetstream Cloud,HealthTech,South,Mid,Q4_2022,47.03,13.51,2.09,6.59,741,575,7.96,37,5.39,
+F035,Jetstream Cloud,HealthTech,South,Mid,Q1_2023,50.18,15.83,2.31,9.14,511,168,6.64,58,4.05,19.3
+F035,Jetstream Cloud,HealthTech,South,Mid,Q2_2023,51.04,16.31,2.16,9.35,971,393,6.74,48,4.12,16.53
+F035,Jetstream Cloud,HealthTech,South,Mid,Q3_2023,52.93,14.12,2.39,7.79,846,468,9.74,58,3.55,16.26
+F035,Jetstream Cloud,HealthTech,South,Mid,Q4_2023,53.98,14.52,1.99,7.43,477,327,5.72,47,5.22,14.77
+F036,Kestrel Security,HealthTech,South,Mid,Q1_2022,54.8,9.57,3.95,9.72,640,368,8.16,56,6.7,
+F036,Kestrel Security,HealthTech,South,Mid,Q2_2022,57.68,10.0,3.94,8.7,635,506,3.31,38,4.23,
+F036,Kestrel Security,HealthTech,South,Mid,Q3_2022,59.66,10.55,4.03,9.41,1016,505,7.78,51,3.21,
+F036,Kestrel Security,HealthTech,South,Mid,Q4_2022,62.01,8.57,4.4,10.11,720,340,8.58,47,5.12,
+F036,Kestrel Security,HealthTech,South,Mid,Q1_2023,63.68,9.99,4.1,9.34,781,363,9.1,49,8.56,16.2
+F036,Kestrel Security,HealthTech,South,Mid,Q2_2023,65.52,10.4,4.35,9.8,866,177,4.16,37,8.76,13.6
+F036,Kestrel Security,HealthTech,South,Mid,Q3_2023,68.26,10.36,4.31,12.16,1450,602,6.46,46,7.88,14.42
+F036,Kestrel Security,HealthTech,South,Mid,Q4_2023,71.26,13.27,4.13,10.1,881,229,8.85,55,8.8,14.92
+F037,Luminary FinTech,HealthTech,South,High,Q1_2022,77.2,29.27,9.36,13.56,1273,531,5.77,78,9.18,
+F037,Luminary FinTech,HealthTech,South,High,Q2_2022,86.03,24.07,9.14,13.46,1726,586,5.4,68,5.96,
+F037,Luminary FinTech,HealthTech,South,High,Q3_2022,92.48,23.27,9.19,14.41,843,284,5.91,64,6.49,
+F037,Luminary FinTech,HealthTech,South,High,Q4_2022,102.15,24.88,9.21,16.56,1085,233,5.63,62,11.05,
+F037,Luminary FinTech,HealthTech,South,High,Q1_2023,111.7,28.52,8.86,15.63,2046,455,1.36,80,12.05,44.69
+F037,Luminary FinTech,HealthTech,South,High,Q2_2023,123.88,27.41,9.18,19.82,1410,205,4.62,75,13.05,43.99
+F037,Luminary FinTech,HealthTech,South,High,Q3_2023,136.14,25.3,9.52,23.72,2403,567,3.69,61,7.66,47.21
+F037,Luminary FinTech,HealthTech,South,High,Q4_2023,150.76,30.24,8.98,23.86,2431,181,1.41,63,13.27,47.59
+F038,Momentum Analytics,Cybersecurity,International,Mid,Q1_2022,43.02,14.28,3.83,8.99,539,201,9.3,51,3.95,
+F038,Momentum Analytics,Cybersecurity,International,Mid,Q2_2022,45.55,15.33,3.83,10.07,654,323,3.87,47,6.16,
+F038,Momentum Analytics,Cybersecurity,International,Mid,Q3_2022,47.77,14.01,3.66,11.54,852,563,6.57,57,5.92,
+F038,Momentum Analytics,Cybersecurity,International,Mid,Q4_2022,50.41,13.7,3.74,11.74,523,550,2.34,49,2.81,
+F038,Momentum Analytics,Cybersecurity,International,Mid,Q1_2023,53.45,14.34,4.07,12.05,522,147,4.25,39,3.4,24.25
+F038,Momentum Analytics,Cybersecurity,International,Mid,Q2_2023,55.71,17.15,4.1,11.36,970,524,7.32,38,7.76,22.31
+F038,Momentum Analytics,Cybersecurity,International,Mid,Q3_2023,57.36,15.03,4.17,13.99,701,577,4.01,46,4.48,20.07
+F038,Momentum Analytics,Cybersecurity,International,Mid,Q4_2023,59.9,14.23,3.52,14.3,1078,164,3.14,65,5.79,18.83
+F039,Nova Platforms,Cloud Infrastructure,West,Mid,Q1_2022,38.55,9.08,3.9,8.6,338,357,4.96,50,3.05,
+F039,Nova Platforms,Cloud Infrastructure,West,Mid,Q2_2022,40.93,10.34,3.52,7.37,326,195,5.27,44,2.47,
+F039,Nova Platforms,Cloud Infrastructure,West,Mid,Q3_2022,43.15,11.95,3.76,9.56,788,140,3.94,39,2.85,
+F039,Nova Platforms,Cloud Infrastructure,West,Mid,Q4_2022,45.66,9.85,3.78,9.73,557,363,6.02,46,2.99,
+F039,Nova Platforms,Cloud Infrastructure,West,Mid,Q1_2023,47.04,11.4,3.84,10.81,637,283,2.83,60,3.85,22.02
+F039,Nova Platforms,Cloud Infrastructure,West,Mid,Q2_2023,49.64,8.68,3.84,10.33,755,344,7.95,46,3.55,21.28
+F039,Nova Platforms,Cloud Infrastructure,West,Mid,Q3_2023,52.56,13.11,3.69,10.19,520,216,4.42,48,7.1,21.81
+F039,Nova Platforms,Cloud Infrastructure,West,Mid,Q4_2023,56.17,13.55,4.2,11.75,619,256,3.45,39,4.43,23.02
+F040,Obsidian Cyber,Cloud Infrastructure,International,Low,Q1_2022,12.5,4.57,1.7,2.69,218,467,5.85,31,1.8,
+F040,Obsidian Cyber,Cloud Infrastructure,International,Low,Q2_2022,13.17,3.73,1.34,2.84,166,135,8.98,26,0.74,
+F040,Obsidian Cyber,Cloud Infrastructure,International,Low,Q3_2022,13.44,5.76,1.74,2.96,84,540,8.35,43,1.77,
+F040,Obsidian Cyber,Cloud Infrastructure,International,Low,Q4_2022,13.68,4.64,1.7,2.6,50,349,8.38,44,1.55,
+F040,Obsidian Cyber,Cloud Infrastructure,International,Low,Q1_2023,14.04,5.07,1.68,3.18,125,288,7.98,34,1.98,12.33
+F040,Obsidian Cyber,Cloud Infrastructure,International,Low,Q2_2023,14.09,5.16,2.07,3.19,170,302,6.62,39,1.7,6.95
+F040,Obsidian Cyber,Cloud Infrastructure,International,Low,Q3_2023,14.74,6.07,1.57,3.15,73,161,9.53,25,1.91,9.69
+F040,Obsidian Cyber,Cloud Infrastructure,International,Low,Q4_2023,14.88,6.75,1.83,3.14,250,660,2.72,40,1.06,8.75
+F041,Parallax EdTech,SaaS,International,Mid,Q1_2022,59.16,8.29,2.28,11.77,1072,115,6.84,38,7.4,
+F041,Parallax EdTech,SaaS,International,Mid,Q2_2022,61.1,8.16,2.4,9.96,683,149,7.57,42,5.8,
+F041,Parallax EdTech,SaaS,International,Mid,Q3_2022,62.75,10.16,2.32,10.49,924,525,5.34,52,5.16,
+F041,Parallax EdTech,SaaS,International,Mid,Q4_2022,64.72,8.78,2.39,10.32,717,112,9.21,62,6.62,
+F041,Parallax EdTech,SaaS,International,Mid,Q1_2023,67.43,10.78,2.5,12.12,597,435,7.6,47,7.94,13.98
+F041,Parallax EdTech,SaaS,International,Mid,Q2_2023,68.87,7.92,2.58,11.48,1289,244,7.02,56,9.45,12.72
+F041,Parallax EdTech,SaaS,International,Mid,Q3_2023,69.03,7.34,2.85,11.9,724,359,1.12,48,7.84,10.01
+F041,Parallax EdTech,SaaS,International,Mid,Q4_2023,70.0,9.87,2.56,13.98,990,442,5.44,26,5.32,8.16
+F042,Quorum Health,Cybersecurity,West,Low,Q1_2022,14.37,-5.61,1.53,3.12,167,282,11.4,33,1.44,
+F042,Quorum Health,Cybersecurity,West,Low,Q2_2022,14.53,-5.52,2.09,3.49,159,355,4.14,33,1.44,
+F042,Quorum Health,Cybersecurity,West,Low,Q3_2022,15.15,-3.6,2.01,3.27,132,583,8.56,30,0.96,
+F042,Quorum Health,Cybersecurity,West,Low,Q4_2022,15.3,-1.99,1.86,3.84,344,762,10.39,25,1.97,
+F042,Quorum Health,Cybersecurity,West,Low,Q1_2023,15.86,-1.79,1.86,3.33,61,205,7.08,37,1.99,10.39
+F042,Quorum Health,Cybersecurity,West,Low,Q2_2023,15.87,-5.19,2.05,3.07,199,714,6.02,35,1.33,9.22
+F042,Quorum Health,Cybersecurity,West,Low,Q3_2023,16.3,-2.05,2.15,3.38,193,332,1.77,23,2.23,7.62
+F042,Quorum Health,Cybersecurity,West,Low,Q4_2023,16.59,-2.54,2.35,3.73,151,439,7.95,31,0.87,8.43
+F043,Radius SaaS,EdTech,West,Mid,Q1_2022,42.15,17.89,2.18,4.47,386,626,9.73,51,5.64,
+F043,Radius SaaS,EdTech,West,Mid,Q2_2022,43.62,18.81,2.42,5.85,759,246,7.23,48,3.68,
+F043,Radius SaaS,EdTech,West,Mid,Q3_2022,46.06,15.17,2.44,4.82,698,569,10.21,42,2.45,
+F043,Radius SaaS,EdTech,West,Mid,Q4_2022,47.72,18.92,2.39,5.24,736,91,9.27,37,6.66,
+F043,Radius SaaS,EdTech,West,Mid,Q1_2023,48.33,19.63,2.28,6.52,988,193,4.0,59,3.49,14.67
+F043,Radius SaaS,EdTech,West,Mid,Q2_2023,49.4,21.4,2.41,5.38,665,573,4.29,61,3.0,13.25
+F043,Radius SaaS,EdTech,West,Mid,Q3_2023,50.4,15.5,2.49,6.13,480,201,2.72,35,5.09,9.43
+F043,Radius SaaS,EdTech,West,Mid,Q4_2023,51.54,18.8,2.16,5.89,525,492,2.65,52,6.79,8.0
+F044,Solstice AI,Cybersecurity,West,High,Q1_2022,83.68,35.12,7.53,20.02,1298,199,6.51,77,5.67,
+F044,Solstice AI,Cybersecurity,West,High,Q2_2022,88.64,34.27,7.69,20.55,965,379,6.87,67,9.06,
+F044,Solstice AI,Cybersecurity,West,High,Q3_2022,94.55,33.8,7.75,18.26,1169,339,6.67,55,11.61,
+F044,Solstice AI,Cybersecurity,West,High,Q4_2022,98.64,34.07,8.08,20.44,1368,534,3.17,61,10.67,
+F044,Solstice AI,Cybersecurity,West,High,Q1_2023,105.67,35.94,7.75,25.98,1796,434,1.77,66,8.21,26.28
+F044,Solstice AI,Cybersecurity,West,High,Q2_2023,111.32,32.68,7.89,22.09,1752,374,3.14,63,11.41,25.58
+F044,Solstice AI,Cybersecurity,West,High,Q3_2023,118.71,34.86,7.94,29.08,1354,517,2.91,61,13.03,25.55
+F044,Solstice AI,Cybersecurity,West,High,Q4_2023,124.18,35.32,8.12,28.97,1089,341,3.48,68,17.44,25.89
+F045,Threshold Finance,EdTech,West,Mid,Q1_2022,44.72,19.38,4.51,5.05,376,363,8.34,51,4.16,
+F045,Threshold Finance,EdTech,West,Mid,Q2_2022,46.34,18.98,4.8,4.73,601,88,4.71,52,6.03,
+F045,Threshold Finance,EdTech,West,Mid,Q3_2022,47.69,20.11,4.79,5.04,815,267,9.97,52,6.67,
+F045,Threshold Finance,EdTech,West,Mid,Q4_2022,48.17,17.44,4.93,5.11,876,89,2.48,49,3.45,
+F045,Threshold Finance,EdTech,West,Mid,Q1_2023,48.89,20.1,4.99,5.25,945,148,9.85,42,5.07,9.33
+F045,Threshold Finance,EdTech,West,Mid,Q2_2023,49.99,16.93,4.93,6.36,414,283,9.35,58,5.84,7.88
+F045,Threshold Finance,EdTech,West,Mid,Q3_2023,51.41,19.07,4.82,6.76,689,614,1.25,53,3.94,7.8
+F045,Threshold Finance,EdTech,West,Mid,Q4_2023,53.74,21.01,5.02,5.88,907,522,7.6,29,7.86,11.56
+F046,Upswell Cloud,SaaS,South,Low,Q1_2022,19.48,1.87,1.45,3.42,227,286,6.2,37,1.35,
+F046,Upswell Cloud,SaaS,South,Low,Q2_2022,19.67,-0.01,1.48,3.39,349,363,9.74,33,2.14,
+F046,Upswell Cloud,SaaS,South,Low,Q3_2022,19.87,3.99,1.7,3.64,511,652,3.14,34,2.74,
+F046,Upswell Cloud,SaaS,South,Low,Q4_2022,19.72,3.22,1.54,3.34,256,218,7.2,17,2.3,
+F046,Upswell Cloud,SaaS,South,Low,Q1_2023,19.86,1.81,1.81,4.05,329,556,8.6,23,1.37,1.95
+F046,Upswell Cloud,SaaS,South,Low,Q2_2023,20.39,3.04,1.44,3.69,299,355,0.5,18,2.51,3.67
+F046,Upswell Cloud,SaaS,South,Low,Q3_2023,20.12,5.01,1.58,3.99,326,513,7.85,38,1.4,1.25
+F046,Upswell Cloud,SaaS,South,Low,Q4_2023,20.21,6.58,1.35,3.79,228,858,9.43,19,1.07,2.48
+F047,Vector Security,FinTech,Midwest,Mid,Q1_2022,62.08,16.14,4.7,8.87,968,224,4.14,39,5.16,
+F047,Vector Security,FinTech,Midwest,Mid,Q2_2022,64.67,16.55,5.37,9.05,533,93,4.11,35,3.89,
+F047,Vector Security,FinTech,Midwest,Mid,Q3_2022,66.47,18.22,5.22,10.5,879,304,9.19,50,6.78,
+F047,Vector Security,FinTech,Midwest,Mid,Q4_2022,67.75,16.62,5.08,10.28,899,310,1.5,44,6.73,
+F047,Vector Security,FinTech,Midwest,Mid,Q1_2023,69.58,17.09,5.17,8.74,848,393,2.48,40,6.37,12.07
+F047,Vector Security,FinTech,Midwest,Mid,Q2_2023,73.29,17.03,5.05,8.75,714,272,3.82,31,10.39,13.33
+F047,Vector Security,FinTech,Midwest,Mid,Q3_2023,75.19,19.5,4.89,10.41,1420,120,9.2,64,7.16,13.11
+F047,Vector Security,FinTech,Midwest,Mid,Q4_2023,78.62,19.13,5.46,11.36,1499,402,1.22,28,4.74,16.04
+F048,Windward Metrics,Cloud Infrastructure,Midwest,High,Q1_2022,96.08,22.73,7.02,19.24,723,289,6.66,57,8.09,
+F048,Windward Metrics,Cloud Infrastructure,Midwest,High,Q2_2022,107.35,23.7,6.75,20.28,1024,286,0.59,56,8.75,
+F048,Windward Metrics,Cloud Infrastructure,Midwest,High,Q3_2022,119.37,24.17,6.77,23.31,1054,188,6.33,68,13.55,
+F048,Windward Metrics,Cloud Infrastructure,Midwest,High,Q4_2022,130.07,24.63,7.2,28.89,1633,587,1.86,68,18.92,
+F048,Windward Metrics,Cloud Infrastructure,Midwest,High,Q1_2023,142.64,24.98,7.25,32.0,2048,407,4.56,56,15.78,48.46
+F048,Windward Metrics,Cloud Infrastructure,Midwest,High,Q2_2023,157.92,24.93,7.6,33.65,2417,549,5.64,56,21.05,47.11
+F048,Windward Metrics,Cloud Infrastructure,Midwest,High,Q3_2023,178.22,23.4,7.41,31.8,2441,346,7.27,68,19.3,49.3
+F048,Windward Metrics,Cloud Infrastructure,Midwest,High,Q4_2023,196.7,25.25,7.35,39.61,1545,419,1.93,50,15.95,51.23
+F049,Xeris EdTech,SaaS,West,Mid,Q1_2022,52.54,14.29,4.17,8.75,690,192,4.93,60,6.38,
+F049,Xeris EdTech,SaaS,West,Mid,Q2_2022,54.7,13.51,3.84,8.95,446,434,2.88,36,6.68,
+F049,Xeris EdTech,SaaS,West,Mid,Q3_2022,56.99,11.03,4.49,11.34,693,245,7.15,54,6.39,
+F049,Xeris EdTech,SaaS,West,Mid,Q4_2022,59.37,15.38,4.2,11.42,865,611,2.12,47,3.94,
+F049,Xeris EdTech,SaaS,West,Mid,Q1_2023,60.95,13.02,3.98,10.61,851,585,5.47,60,8.17,16.02
+F049,Xeris EdTech,SaaS,West,Mid,Q2_2023,62.87,13.67,4.15,10.59,880,596,3.61,43,6.52,14.93
+F049,Xeris EdTech,SaaS,West,Mid,Q3_2023,65.51,15.92,4.35,12.41,1235,514,4.31,54,5.41,14.94
+F049,Xeris EdTech,SaaS,West,Mid,Q4_2023,67.24,14.13,4.49,10.51,1130,428,4.23,52,7.88,13.25
+F050,Yellowstone Tech,Cloud Infrastructure,Midwest,Mid,Q1_2022,51.88,9.74,1.21,10.92,616,585,3.66,43,3.47,
+F050,Yellowstone Tech,Cloud Infrastructure,Midwest,Mid,Q2_2022,55.5,8.93,1.55,12.18,517,387,5.32,43,6.77,
+F050,Yellowstone Tech,Cloud Infrastructure,Midwest,Mid,Q3_2022,56.86,7.65,1.35,12.04,851,405,1.34,53,5.97,
+F050,Yellowstone Tech,Cloud Infrastructure,Midwest,Mid,Q4_2022,59.87,5.33,2.01,11.11,1075,222,1.63,52,6.17,
+F050,Yellowstone Tech,Cloud Infrastructure,Midwest,Mid,Q1_2023,63.1,12.12,1.36,11.88,884,500,9.74,41,7.84,21.62
+F050,Yellowstone Tech,Cloud Infrastructure,Midwest,Mid,Q2_2023,65.04,11.75,1.61,13.2,1357,223,4.07,53,7.79,17.18
+F050,Yellowstone Tech,Cloud Infrastructure,Midwest,Mid,Q3_2023,67.59,8.77,1.87,12.26,1216,343,3.95,48,4.39,18.87
+F050,Yellowstone Tech,Cloud Infrastructure,Midwest,Mid,Q4_2023,72.84,10.6,1.67,14.83,874,599,4.42,39,8.35,21.67
